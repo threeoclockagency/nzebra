@@ -18,6 +18,6 @@
   },
   "devDependencies": {
     "@astrojs/sitemap": "^3.7.6",
-    "node-html-parser": "^9.0.7"
+    "node-html-parser": "^9.0.10"
   }
 }
