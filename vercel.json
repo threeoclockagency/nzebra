@@ -9,8 +9,13 @@
       "permanent": true
     },
     {
+      "source": "/documents/modules/m1/introduction-to-the-module.pdf",
+      "destination": "/course/climate-change-adaptation",
+      "permanent": true
+    },
+    {
       "source": "/documents/Introduction-to-Module-1.pdf",
-      "destination": "/documents/modules/m1/introduction-to-the-module.pdf",
+      "destination": "/course/climate-change-adaptation",
       "permanent": true
     },
     {

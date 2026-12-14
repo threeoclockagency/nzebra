@@ -52,23 +52,21 @@ const PRACTICE = { num: '03', name: 'Practice', hint: 'Test yourself after each 
 export const teachingMaterials: Record<number, ModuleTM> = {
   1: {
     groups: [
-      {
-        ...START,
-        docs: [
-          { tag: 'Intro', title: 'Introduction to the module', file: 'modules/m1/introduction-to-the-module.pdf', pages: 1 },
-        ],
-      },
+      // "Start here" (Introduction to the module) was removed for this module,
+      // so Lectures/Practice are renumbered 01/02 here via a local num override.
       {
         ...LECTURES,
+        num: '01',
         docs: [
-          { tag: 'L1', title: 'Part 1: Climate change fundamentals', file: 'modules/m1/part-1-climate-change-fundamentals.pdf', pages: 31 },
-          { tag: 'L2', title: 'Part 2: Climate models and future climate data', file: 'modules/m1/part-2-climate-models-and-future-climate-data.pdf', pages: 4 },
-          { tag: 'L3', title: 'Part 3: Climate adaptation, resilience and mitigation', file: 'modules/m1/part-3-climate-adaptation-resilience-and-mitigation.pdf', pages: 20 },
-          { tag: 'L4', title: 'Part 4: Climate resilience and urban infrastructure', file: 'modules/m1/part-4-climate-resilience-and-urban-infrastructure.pdf', pages: 20 },
+          { tag: 'L1', title: 'Part 1: Climate change fundamentals', file: 'modules/m1/part-1-climate-change-fundamentals.pdf', pages: 18 },
+          { tag: 'L2', title: 'Part 2: Climate models and future climate data', file: 'modules/m1/part-2-climate-models-and-future-climate-data.pdf', pages: 10 },
+          { tag: 'L3', title: 'Part 3: Climate adaptation, resilience and mitigation', file: 'modules/m1/part-3-climate-adaptation-resilience-and-mitigation.pdf', pages: 26 },
+          { tag: 'L4', title: 'Part 4: Climate resilience and urban infrastructure', file: 'modules/m1/part-4-climate-resilience-and-urban-infrastructure.pdf', pages: 19 },
         ],
       },
       {
         ...PRACTICE,
+        num: '02',
         docs: [
           { tag: 'Q1', title: 'Study questions Part 1', file: 'modules/m1/study-questions-part-1.pdf', pages: 4, goesWith: 1 },
           { tag: 'Q2', title: 'Study questions Part 2', file: 'modules/m1/study-questions-part-2.pdf', pages: 4, goesWith: 2 },
